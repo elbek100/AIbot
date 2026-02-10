@@ -1,0 +1,5 @@
+__pycache__
+.venv/
+db.splite3
+config.py
+.idea/
